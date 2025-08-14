@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <link rel="stylesheet" href="Registration.css">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form
+    </h1>
+    <form  id="form" method="POST">
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="age">Age: </label>
+        <input type="number" id="age" name="age" required>
+
+        <label for="gender">Gender: </label>
+        <select id="gender" name="gender" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="others">Others</option>
+        </select>
+
+        <label for="year">Year: </label>
+        <input type="text" id="year" name="year" required>
+
+        <label for="branch">Branch: </label>
+        <input type="text" id="branch" name="branch" required>
+
+        <label for="Specialization">Specialization: </label>
+        <input type="text" id="Specialization" name="Specialization" required>
+
+        <label for="courseOffering">Course Offering: </label>
+        <select name="courseOffering" id="courseOffering" required>
+            <option value="Javascript">Javascript</option>
+            <option value="Typescript">Typescript</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="CSharp">CSharp</option>
+            <option value="PHP">PHP</option>
+        </select>
+       <div>
+         <button type="reset">Reset</button>
+        <button type="submit" >Register</button>
+       </div>
+    </form>
+
+    </form>
+
+    <script src="Registration.js"></script>
+</body>
+</html>
